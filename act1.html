@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input[type="text"]{
+            border: 2px dashed red;
+        }
+        input[type="number"]{
+            border: 2px dashed blue;
+        }
+        ul>li {
+            color: green;
+        }
+        h1 + p {
+            color: orange;
+            font-size: 30px;
+           font-family: Verdana, Geneva, Tahoma, sans-serif;
+           
+        }
+        p::first-letter{
+            font-size: 70px;
+            color: blue;
+            
+        }
+        a:hover{
+            font-size: 50px;
+            color: green;
+        }
+        a::after{
+            content: "👨‍🎓";
+            
+        }
+        p::after{
+            content: "💻";
+        }
+        h1::before{
+            content: "⭐ star";
+        }
+        ul li:nth-child(2){
+            background-color: yellow;
+            font-size: 30px;
+        }
+        p:not(#id1){
+            border: 2px solid black;
+        }
+       *{
+        text-align: center;
+        background-color: pink;
+       }
+
+        
+        
+    </style>
+</head>
+
+
+<body>
+    <label for="name">Name</label>
+    <input type="text"><br><br>
+    <label for="number">Number</label>
+    <input type="number"><br>
+    <ul>
+        <li>pen</li>
+        <li>pencil</li>
+        <li>paper</li>
+        <li>book</li>
+    </ul>
+    <h1> Sibling selector</h1>
+    <p id="id1">Welcome to codingal</p>
+    <p id="id2">Codingal is the best for learning coding</p>
+    <p>Anindra kar - Student</p>
+    <p>Number 1 coding platform</p>
+    <a href="https://www.codingal.com/student/dashboard/">Codingal</a>
+    
+    
+</body>
+</html>
